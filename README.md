@@ -14,13 +14,13 @@
 - 💬 **AI Chatbot** — Personalized dietary recommendations, custom meal plans
 
 ## 🎯 Live Demo
-**Try the app:** [https://pullancu-cpe.github.io/fittrackai-web-app/]
+**Try the app:** [https://fittrackaijmps-hub.github.io/fittrackai-web-app/]
 
 ## 👤 How to Use
 1. Scan the QR code or visit the link
 2. Enter your User ID to login
 3. View your health metrics and meal plan
-<img src="FitTrackAI Web-app QR.png" width="200"/>
+<img src="FitTrackAI Web-App QR.png" width="200"/>
 
 ## 🛠️ Technologies
 - **Frontend** — HTML5, CSS3, JavaScript (Vanilla JS), Chart.js, PapaParse
